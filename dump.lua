@@ -13,8 +13,8 @@ if not getgc or not writefile then warn("[dump] need getgc + writefile"); return
 
 pcall(function()
     local genv = (getgenv and getgenv()) or _G
-    genv.SCRIPT_KEY = SCRIPT_KEY
-    genv.script_key = SCRIPT_KEY
+    genv.SCRIPT_KEY = LD39015012137038
+    genv.script_key = LD39015012137038
 end)
 
 local function fromhex(h) return (h:gsub("..", function(c) return string.char(tonumber(c, 16)) end)) end
